@@ -22,7 +22,7 @@ To add a new feature, please create a branch from develop using Gitflow. [[To th
 
 I chose to code this project because Google offers an SDK for all their tools as well as documentation in Java with examples of code in this language and also because of my personal preferences. Despite the years, Java is still a widely used language, as confirmed by [Github Octoverse](https://octoverse.github.com/2022/top-programming-languages).
 
-#### Google Cloud Storage
+#### Google Cloud Storage V1
 
 I'd never had the opportunity to work with Google's tools. After analysis, their documentation as well as the community around their product is great and good. So I decided to discover their tools.
 
