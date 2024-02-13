@@ -20,7 +20,7 @@ To add a new feature, please create a branch from develop using Gitflow. [[To th
 
 #### Java
 
-I chose to code this project because Google offers an SDK for all their tools as well as documentation in Java with examples of code in this language and also because of my personal preferences.
+I chose to code this project because Google offers an SDK for all their tools as well as documentation in Java with examples of code in this language and also because of my personal preferences. Despite the years, Java is still a widely used language, as confirmed by [Github Octoverse](https://octoverse.github.com/2022/top-programming-languages).
 
 #### Google Cloud Storage
 
@@ -33,3 +33,11 @@ Google's Gson library is used to convert Java objects into their JSON representa
 ### Commit Rules
 
 I use very simple commit rules. The commit message **starts with an infinitive verb and describes the added/deleted content clearly in one sentence**. If your commit requires two sentences because the code added modifies two things, please make two separate commits. This is to improve readability and also simplify versioning.
+
+### Bibliography
+
+[Google Cloud Storage](https://cloud.google.com/java/docs/reference/google-cloud-storage/latest/overview)
+
+[Google Cloud Vision API v1](https://cloud.google.com/vision/docs/labels)
+
+[jUnit](https://junit.org/junit5/docs/current/user-guide/#writing-tests)
