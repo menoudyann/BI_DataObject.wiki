@@ -1,7 +1,14 @@
 # BI_DataObject - Wiki
 
 ### Naming Convention
+
+#### Implementation
+
 This project follows the naming conventions specific to Java. [Here is a link to these conventions on the Oracle site](https://www.oracle.com/java/technologies/javase/codeconventions-namingconventions.html).
+
+#### Tests
+
+This project follows the naming conventions specific to jUnit. [Here is a link to these conventions](https://junit.org/junit5/docs/current/user-guide/#writing-tests)
 
 ### Branches Strategy
 
